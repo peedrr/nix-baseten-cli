@@ -1,1 +1,1 @@
-/nix/store/xkfm95kl9mz943phqpjmz4qzqsss3b0l-baseten-1.9.0
+/nix/store/zwf2l8agf4jq59zsc8f76mjz0n3fb75g-baseten-1.10.0
